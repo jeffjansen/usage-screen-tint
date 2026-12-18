@@ -1,0 +1,5 @@
+{
+  "name": "jeff-mods",
+  "owner": { "name": "Jeff Jansen" },
+  "plugins": [ { "name": "usage-screen-tint", "source": "./", "description": "Tints the desktop app white, amber or red as the 5-hour usage limit fills up" } ]
+}
